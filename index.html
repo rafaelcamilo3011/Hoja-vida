@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hoja de Vida</title>
+    <style>
+
+    h2{
+        color:rgb(56, 112, 114);
+        font-family: 'Times New Roman', Times, serif;
+    }
+    .title-img{
+        background-color:antiquewhite ;
+    }
+
+
+    </style>
+    <link rel="stylesheet" href="css/style.css">
+</head> 
+
+<body>
+
+    <h1 style="color:blue; ">Sobre mi</h1>
+    <h2>Introduccion</h2>
+    <p>
+        Hola, mi nombre es <b>Rafael Camilo Rodriguez Ayala</b>. Esta es una pagina web basica creada como parte del
+        laboratorio de HTML y Git. Aqui encontraras informacion sobre mi, mis pasatiempos, mis tareas pendientes y un
+        formulario para conectarme.
+    </p>
+    <h2>Perfil profesional - Educativos</h2>
+    <p class="card">
+        Soy estudiante de Ingenieria en Sistemas de 4to semestre con intereses en el <u>desarrollo web y la
+            programacion</u>. Me gusta aprender nuevas tecnologias y construir proyectos que me permitan mejorar mis
+        habilidades.
+    </p>
+
+    <h2 class="title-img">Mi fotografia - Mi imagen</h2>
+    <img src="img/image.png" width="200px" alt="Rafael">
+    <h2>Mis Redes Sociales</h2>
+    <a href="">Facebook</a>
+    <a href="">Instagram</a>
+    <a href="https://www.linkedin.com/in/rafael-camilo-rodr%C3%ADguez-ayala-10bb5a396/">Linkledin</a>
+    <a href="">Whatsapp</a>
+    <a href="https://www.youtube.com/channel/UCsQBsZJltmLzlsJNG7HevBg">Youtube</a>
+
+    <h2>Mis Pasatiempos</h2>
+    <ol>
+        <li>Dormir</li>
+        <li>Hablar con la familia</li>
+        <li>Ver Peliculas</li>
+    </ol>
+    <h2>Mis deportes favoritos</h2>
+    <ul>
+        <li>Manejar bicicleta</li>
+        <li>Jugar Baloncesto</li>
+        <li>Jugar Futbol</li>
+    </ul>
+    
+    <h2>Mi Horario</h2>
+    <table >
+        <thead> 
+            <tr>
+                <th>Dia</th>
+                <th>actividad</th>
+            </tr>
+        </thead>
+        <tbody>
+           <tr>
+                <td>Lunes</td>
+                <td>Programacion 2</td>
+           </tr>
+           <tr>
+                <td>Martes</td>
+                <td>Estructura de datos</td>
+           </tr>
+           <tr>
+                <td>Miercoles</td>
+                <td>Programacion 2</td>
+           </tr>
+           <tr>
+                <td>Jueves</td>
+                <td>Estructura de datos</td>
+           </tr>
+           <tr>
+                <td>Viernes</td>
+                <td>Calculo Multivariable</td>
+           </tr>
+           <tr>
+                <td>Sabado</td>
+                <td>Estadistica</td>
+           </tr>
+        </tbody>
+
+    </table>
+    <h2>Formulario de contacto</h2>
+    <form action=""><br>
+        <label for="txtnombre">Nombre:</label><br>
+        <input type="text" name="txtnombre" id="txtnombre" placeholder="Registra tu nombre" required><br><br>
+        <label for="txtemail">Email:</label><br>
+        <input type="email" name="txtemail" id="txtemail" placeholder="email@domain.com" required><br><br>
+        <label for="txtdescripcion">Descripcion de solicitud</label><br>
+        <textarea name="txtdescripcion" id="txtdescripcion" required>Describa su solicitud </textarea><br><br>
+        <input type="button" value="Enviar solicitud"><br>
+    </form>
+    <a href="https://github.com/rafaelcamilo3011/Hoja-vida.git">Repositorio github del ejemplo</a>
+</body>
+
+</html>
